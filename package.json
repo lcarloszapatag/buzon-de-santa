@@ -1,0 +1,14 @@
+{
+  "name": "buzon-de-santa",
+  "version": "1.0.0",
+  "description": "Aplicación web Buzón de Santa con Express y Gemini",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.52.0",
+    "express": "^5.1.0"
+  }
+}
