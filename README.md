@@ -13,7 +13,7 @@ Aplicación web construida con **Node.js (Express)** que permite enviar cartas a
 ### 1. Clona el repositorio
 
 ```bash
-git clone [https://github.com/TU-USUARIO/santa-mailbox.git](https://github.com/TU-USUARIO/santa-mailbox.git)
+git clone [https://github.com/lcarloszapatag/buzon-de-santa.git](https://github.com/lcarloszapatag/buzon-de-santa.git) && cd buzon-de-santa
 cd santa-mailbox
 ```
 
